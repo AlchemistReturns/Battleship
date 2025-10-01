@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="battleship.CoordinateTests" tests="5" skipped="0" failures="0" errors="0" timestamp="2025-08-18T14:59:27" hostname="DESKTOP-VU72B9G" time="0.002">
+  <properties/>
+  <testcase name="testAddingDuplicateShip()" classname="battleship.CoordinateTests" time="0.0"/>
+  <testcase name="testGuessingCoordinates()" classname="battleship.CoordinateTests" time="0.0"/>
+  <testcase name="testEquality()" classname="battleship.CoordinateTests" time="0.0"/>
+  <testcase name="testDefaults()" classname="battleship.CoordinateTests" time="0.0"/>
+  <testcase name="testAddingShip()" classname="battleship.CoordinateTests" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

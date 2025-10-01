@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="battleship.BoardTests" tests="9" skipped="0" failures="0" errors="0" timestamp="2025-08-18T14:59:27" hostname="DESKTOP-VU72B9G" time="0.018">
+  <properties/>
+  <testcase name="testSinkingShip()" classname="battleship.BoardTests" time="0.008"/>
+  <testcase name="testResetCoordinates()" classname="battleship.BoardTests" time="0.001"/>
+  <testcase name="testGetShips()" classname="battleship.BoardTests" time="0.001"/>
+  <testcase name="testBoardDimensions()" classname="battleship.BoardTests" time="0.001"/>
+  <testcase name="testBoardConstructor()" classname="battleship.BoardTests" time="0.001"/>
+  <testcase name="testGuessingCoordsImproperly()" classname="battleship.BoardTests" time="0.001"/>
+  <testcase name="testGetCoordinates()" classname="battleship.BoardTests" time="0.0"/>
+  <testcase name="testSettingImproperShips()" classname="battleship.BoardTests" time="0.001"/>
+  <testcase name="testGuessingCoordsProperly()" classname="battleship.BoardTests" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

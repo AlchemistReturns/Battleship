@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="battleship.ShipTests" tests="12" skipped="0" failures="0" errors="0" timestamp="2025-08-18T14:59:27" hostname="DESKTOP-VU72B9G" time="0.007">
+  <properties/>
+  <testcase name="testShipCoordSetting()" classname="battleship.ShipTests" time="0.0"/>
+  <testcase name="testConstructorCoordsEast()" classname="battleship.ShipTests" time="0.001"/>
+  <testcase name="testConstructorCoordsWest()" classname="battleship.ShipTests" time="0.0"/>
+  <testcase name="testConstructorStartEndLimit()" classname="battleship.ShipTests" time="0.001"/>
+  <testcase name="testShipMutabilityConstructorCoords()" classname="battleship.ShipTests" time="0.001"/>
+  <testcase name="testConstructorsNulls()" classname="battleship.ShipTests" time="0.0"/>
+  <testcase name="testConstructorDefaults()" classname="battleship.ShipTests" time="0.001"/>
+  <testcase name="testConstructorCoordsNorth()" classname="battleship.ShipTests" time="0.0"/>
+  <testcase name="testConstructorCoordsSouth()" classname="battleship.ShipTests" time="0.001"/>
+  <testcase name="testConstructorStartEndInvalid()" classname="battleship.ShipTests" time="0.0"/>
+  <testcase name="testConstructorSingleCoord()" classname="battleship.ShipTests" time="0.0"/>
+  <testcase name="testShipMutabilityGetCoords()" classname="battleship.ShipTests" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
